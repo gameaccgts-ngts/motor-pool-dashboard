@@ -817,7 +817,7 @@ export default function MotorPoolDashboard() {
                             value={editingVehicle.type}
                             onChange={(e) => {
                               const type = e.target.value;
-                              const iconMap = { Sedan: Car, SUV: Car, Van: Bus, Truck: Truck };
+                              const iconMap = { Sedan: Car, SUV: Car, Van: Bus, Truck: Truck, Bus: Bus };
                               setEditingVehicle({...editingVehicle, type, icon: iconMap[type]});
                             }}
                             className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500"
@@ -826,6 +826,7 @@ export default function MotorPoolDashboard() {
                             <option value="SUV">SUV</option>
                             <option value="Van">Van</option>
                             <option value="Truck">Truck</option>
+                            <option value="Bus">Bus</option>
                           </select>
                         </div>
                         <div>
